@@ -276,5 +276,5 @@ cyclistic %>%
   geom_bar(stat = 'identity') + scale_y_continuous(labels = function(x) format(x, scientific = FALSE)) + 
   labs(title = "Members Vs Casuals: Bike Type")
 
-![](http://127.0.0.1:30662/graphics/5c0ced6c-074e-48bf-b58e-e9915e019003.png)
+![image](https://user-images.githubusercontent.com/83080759/171727534-8cf3dba4-818d-4a9e-82d2-8b9142d3b6cd.png)
 
