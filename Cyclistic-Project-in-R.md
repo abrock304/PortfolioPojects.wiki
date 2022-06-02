@@ -264,6 +264,8 @@ cyclistic %>%
   ggplot(aes(x = weekday, y = average_duration_mins, fill = member_casual)) + geom_col(position = "dodge") + 
   scale_y_continuous(labels = comma)
 
+![](http://127.0.0.1:30662/graphics/d8bf640b-774a-449d-85a9-a4ca70307306.png)
+
 
 #Determine which bike is the most popular
 
@@ -273,3 +275,6 @@ cyclistic %>%
   ggplot(aes(x = rideable_type, y = number_of_trips, fill = member_casual)) + 
   geom_bar(stat = 'identity') + scale_y_continuous(labels = function(x) format(x, scientific = FALSE)) + 
   labs(title = "Members Vs Casuals: Bike Type")
+
+![](http://127.0.0.1:30662/graphics/5c0ced6c-074e-48bf-b58e-e9915e019003.png)
+
