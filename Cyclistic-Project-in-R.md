@@ -211,6 +211,7 @@ user_type_median
 user_type_max
 user_type_min
 
+![image](https://user-images.githubusercontent.com/83080759/171728512-c877d075-0ff2-4850-9915-d66c240cb2a0.png)
 
 
 #average length of ride of casual and member riders by the day of the week
