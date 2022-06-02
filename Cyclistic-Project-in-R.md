@@ -264,7 +264,6 @@ cyclistic %>%
   ggplot(aes(x = weekday, y = average_duration_mins, fill = member_casual)) + geom_col(position = "dodge") + 
   scale_y_continuous(labels = comma)
 
-https://user-images.githubusercontent.com/83080759/171726747-00c59c62-7617-4597-a7f2-2a1ba437400a.png
 
 #Determine which bike is the most popular
 
