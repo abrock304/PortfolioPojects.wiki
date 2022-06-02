@@ -212,6 +212,7 @@ user_type_max
 user_type_min
 
 
+
 #average length of ride of casual and member riders by the day of the week
 
 average_ride_day_of_week <- aggregate(cyclistic$ride_length_min~cyclistic$member_casual + 
@@ -226,6 +227,10 @@ aggregate(cyclistic$ride_length_min~cyclistic$member_casual
 
 
 View(average_ride_day_of_week)
+
+![image](https://user-images.githubusercontent.com/83080759/171728351-a7fed5b4-4d60-4a3e-b466-824e19ffa90a.png)
+
+
 View(cyclistic)
 
 #Sort by rider type and day of the week
