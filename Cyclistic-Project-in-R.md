@@ -231,6 +231,14 @@ View(average_ride_day_of_week)
 
 ![image](https://user-images.githubusercontent.com/83080759/171728351-a7fed5b4-4d60-4a3e-b466-824e19ffa90a.png)
 
+cyclistic %>%
+  mutate(weekday = wday(started_at, label = TRUE)) %>%
+  group_by(member_casual, weekday) %>%
+  summarize(number_of_rides = n(), average_duration_mins = mean(ride_length_min)) %>%
+  arrange(member_casual, weekday) %>%
+  ggplot(aes(x = weekday, y = average_duration_mins, fill = member_casual)) + geom_col(position = "dodge") + scale_y_continuous(labels = comma)
+
+![image](https://user-images.githubusercontent.com/83080759/171729321-8e0f2938-b440-40b9-b47c-fc2307ea5cce.png)
 
 View(cyclistic)
 
